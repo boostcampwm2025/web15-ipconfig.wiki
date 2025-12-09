@@ -29,4 +29,4 @@
 4. **과정과 배움을 꼼꼼히 기록해서, 좋은 추억과 배움이 남는 팀 프로젝트를 만들자.**
 
 ## 주간 일정
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/9405c16d-d01e-457c-8e53-216f6db3be3c" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/9405c16d-d01e-457c-8e53-216f6db3be3c" />
