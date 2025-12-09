@@ -4,8 +4,8 @@
 
 
 ## [ 팀 성장 목표 및 프로젝트 목표]
-- [Ground Rules](Ground-Rules)
-- [How to Contribute](How-to-Contribute)
+- [프로젝트 목표](프로젝트 목표)
+- [팀 성장 목표](팀 성장 목표)
 
 ---
 
