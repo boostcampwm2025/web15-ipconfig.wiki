@@ -4,4 +4,4 @@
 
 ---
 
-- [📊 Notion 백로그](https://www.notion.so/2a08afdcc52180dbafcfc725a03419e3)
+- [📊 Notion 백로그](https://www.notion.so/_web15-2c374a2c070c8082a694d11dae8dc0dc?source=copy_link)
