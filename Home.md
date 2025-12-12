@@ -31,7 +31,7 @@
 ## 서비스 주요 기획
 > **우리 팀의 0번째 스프린트, `team.config`**  
 
-[노션 링크](https://www.notion.so/2c774a2c070c80c79f23e415644d396e?source=copy_link)
+[🔗 노션 링크](https://www.notion.so/2c774a2c070c80c79f23e415644d396e?source=copy_link)
 
 - **프로젝트명:** `team.config` (팀컨피그)
 - **슬로건:** 우리 팀의 0번째 스프린트를 위한 모든 것
