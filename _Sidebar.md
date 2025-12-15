@@ -10,4 +10,11 @@
 
 ## 회의 요약
 
+<details>
+<summary>1주차</summary>
+<div markdown="1">
+
 - [[2025/12/09]]
+
+</div>
+</details>
