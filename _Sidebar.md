@@ -19,6 +19,18 @@
 
 ## [[🏁 ADR]]
 
+<details>
+<summary>세부 내용</summary>
+<div markdown="1">
+
+- [[01. WebSocket 이벤트 문서화]]
+- [[2025/12/10]]
+- [[2025/12/11]]
+- [[2025/12/12]]
+
+</div>
+</details>
+
 ## 회의 요약
 
 <details>
