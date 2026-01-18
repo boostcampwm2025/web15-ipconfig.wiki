@@ -17,7 +17,7 @@
 ## 💻 개발자 문서
 - [[Docker Compose 실행 가이드]]
 
-## [[🏁 ADR]]
+## 🏁 ADR
 
 <details>
 <summary>세부 내용</summary>
