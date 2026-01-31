@@ -30,9 +30,10 @@
 
 ## 서비스 주요 기획
 <img src="https://github.com/boostcampwm2025/web15-ipconfig/raw/docs/308-cutie-pretty-readme/.github/asset/teamconfig_github_cover.png" />
+
 > **우리 팀의 0번째 스프린트는, `team.config`에서**  
 
-👉[프로토타입은 이 링크로!](http://223.130.152.114/)  
+👉[teamconfig.work](http://teamconfig.work/)  
 [🔗 노션 링크](https://www.notion.so/2c774a2c070c80c79f23e415644d396e?source=copy_link)
 
 - **프로젝트명:** `team.config` (팀컨피그)
