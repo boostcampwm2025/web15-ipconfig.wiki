@@ -40,9 +40,3 @@
 - **서비스 정의:**
     - **개발 팀 빌딩 초기 단계**에서 발생하는 **아이스브레이킹, 룰 세팅, 기술 스택 합의 과정**을 '위젯'과 '시각화 도구'로 돕고
     - 최종 합의 내용을 `README.md` 및 초기 설정 코드로 자동 변환해주는 **개발자 전용 협업 셋업 도구**.
-
-
-## 주간 일정
-<div align="center">
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/9405c16d-d01e-457c-8e53-216f6db3be3c" />
-</div>
