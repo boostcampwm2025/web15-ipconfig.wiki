@@ -11,7 +11,7 @@
 1.  프로젝트의 루트 디렉토리에서 다음 명령어를 실행하여 Docker 컨테이너를 빌드하고 실행합니다.
 
     ```bash
-    docker-compose up --build
+    docker compose up --build
     ```
 
 2.  실행이 완료되면 다음 주소로 접속할 수 있습니다.
@@ -22,7 +22,7 @@
 3.  개발 환경을 중지하려면 터미널에서 `Ctrl + C`를 누르고, 다음 명령어로 컨테이너와 네트워크를 완전히 제거할 수 있습니다.
 
     ```bash
-    docker-compose down
+    docker compose down
     ```
 
 ---
