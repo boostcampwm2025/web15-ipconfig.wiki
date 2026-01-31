@@ -29,7 +29,7 @@
 4. 과정과 배움을 꼼꼼히 기록해서, 좋은 추억과 배움이 남는 팀 프로젝트를 만들자.
 
 ## 서비스 주요 기획
-https://github.com/boostcampwm2025/web15-ipconfig/raw/docs/308-cutie-pretty-readme/.github/asset/teamconfig_github_cover.png
+<img src="https://github.com/boostcampwm2025/web15-ipconfig/raw/docs/308-cutie-pretty-readme/.github/asset/teamconfig_github_cover.png" />
 > **우리 팀의 0번째 스프린트는, `team.config`에서**  
 
 👉[프로토타입은 이 링크로!](http://223.130.152.114/)  
