@@ -2,6 +2,7 @@
 
 - [[🚀 프로젝트 목표]]
 - [[💡 개발 아이디어]]
+- [ipconfig's notion](https://www.notion.so/_web15-2c374a2c070c8082a694d11dae8dc0dc?source=copy_link)
 
 ## 🤝 그라운드 룰
 - [[커뮤니케이션 규칙]]
