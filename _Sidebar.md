@@ -1,26 +1,30 @@
 ## [🏠 우리를 소개합니다](HOME)
-
 - [[🚀 프로젝트 목표]]
 - [[💡 개발 아이디어]]
-- [ipconfig's notion](https://www.notion.so/_web15-2c374a2c070c8082a694d11dae8dc0dc?source=copy_link)
+- [📄 ipconfig's notion](https://www.notion.so/_web15-2c374a2c070c8082a694d11dae8dc0dc?source=copy_link)
+- [[🧑‍💻 기술 스택]]
+
+## 🏗️ 시스템 아키텍처
+- [[☁️ 전체 시스템 구조]]
+- [[💾 Yjs Doc 데이터 설계]]
+- [[📚 API 명세서]]
 
 ## 🤝 그라운드 룰
 - [[커뮤니케이션 규칙]]
 - [[Git 전략]]
 - [[코드 컨벤션]]
 
-## 📕 기획서
+## 🎨 기획 및 설계
 - [[📕 기획서]]
 - [[프로토타입 데모]]
 
-## 💻 개발자 가이드
-- [[📚 API 명세서]]
-- [[Docker Compose 실행 가이드]]
-
-## 🏗️ 인프라 및 도구
-- [[n8n 도입 및 인프라 설정]]
+## ⚡ 핵심 기능 구현 원리
 
 ## 💥 트러블 슈팅
+
+## 💻 개발자 가이드
+- [[Docker Compose 실행 가이드]]
+- [[n8n 도입 및 인프라 설정]]
 
 ## 🏁 ADR
 
