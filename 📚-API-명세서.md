@@ -63,13 +63,7 @@
   "message": ["property X should not be empty"],
   "error": "Bad Request"
 }
-
 ```
 
 ---
 
-### 💡 추가 제안
-
-현재 소스 코드 상에 `SwaggerModule`이 설정되어 있으므로, 서버를 실행한 후 브라우저에서 **`http://localhost:3000/api`**에 접속하시면 코드와 100% 동기화된 대화형 API 문서를 직접 확인하고 테스트하실 수 있습니다.
-
-**혹시 특정 Controller(예: WorkspaceController)의 상세한 파라미터나 응답 값까지 포함하여 작성해 드릴까요?**
