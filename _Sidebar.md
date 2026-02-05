@@ -28,7 +28,7 @@
 - [[Awareness → zustand 상태 관리 구조 통합]]
 
 ## 💥 트러블 슈팅
-- [[CloudFlare proxied 모드 네트워크 지연 문제]]
+- [[네트워크 지연 개선: Cloudflare Proxy 제거 및 자체 SSL 구축]]
 
 ## 💻 개발자 가이드
 - [[Docker Compose 실행 가이드]]
