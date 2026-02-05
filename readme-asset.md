@@ -40,3 +40,12 @@
 ![설정파일내보내기](https://github.com/user-attachments/assets/e044e625-e2dc-49b3-8a88-cc15a99e42fd)
 
 ![커서채팅](https://github.com/user-attachments/assets/734ffdf2-00ee-4b20-9898-457211a96053)
+
+---
+
+<img width="192" alt="image" src="https://github.com/user-attachments/assets/c6e2bd19-e43f-4568-a7c7-0910efa9dfa2" />
+
+<img width="192" alt="image" src="https://github.com/user-attachments/assets/8ff33cdd-da95-48a5-b62a-459b82e78c1f" />
+
+<img width="192" alt="image" src="https://github.com/user-attachments/assets/aa19cd20-1aac-429e-9203-87060b02e24a" />
+
