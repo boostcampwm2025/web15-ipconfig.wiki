@@ -29,3 +29,14 @@
 <br/>
 <img width="33" alt="image" src="https://github.com/user-attachments/assets/457d94da-01cd-4c08-8900-777c4bcc910b" />
 <br/>
+
+---
+![위젯](https://github.com/user-attachments/assets/4f369cbc-4350-4002-b77a-fd1b0a3dabfa)
+
+![동시편집](https://github.com/user-attachments/assets/3deef854-2e77-4555-87f3-ff19169334f6)
+
+![문서내보내기](https://github.com/user-attachments/assets/c2731eae-81e9-4303-a8c4-13bc6bc7a3ec)
+
+![설정파일내보내기](https://github.com/user-attachments/assets/e044e625-e2dc-49b3-8a88-cc15a99e42fd)
+
+![커서채팅](https://github.com/user-attachments/assets/734ffdf2-00ee-4b20-9898-457211a96053)
