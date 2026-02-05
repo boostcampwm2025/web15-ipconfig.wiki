@@ -1,6 +1,5 @@
 ## [🏠 우리를 소개합니다](HOME)
 - [[🚀 프로젝트 목표]]
-- [[💡 개발 아이디어]]
 - [📄 ipconfig's notion](https://www.notion.so/_web15-2c374a2c070c8082a694d11dae8dc0dc?source=copy_link)
 - [[🧑‍💻 기술 스택]]
 
@@ -74,6 +73,7 @@
 <summary>1주차</summary>
 <div markdown="1">
 
+- [[💡 개발 아이디어]]
 - [[2025/12/09]]
 - [[2025/12/10]]
 - [[2025/12/11]]
