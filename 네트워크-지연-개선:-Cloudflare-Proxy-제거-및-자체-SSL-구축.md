@@ -125,7 +125,7 @@ Let's Encrypt 인증서는 90일 만료이므로, `crontab`을 통해 매월 1�
 
 ```
 # Crontab 편집: sudo crontab -e
-0 3 1 * * certbot renew --webroot -w /var/www/certbot --post-hook "docker exec web15-ipconfig-frontend nginx -s reload" >> /var/log/certbot-renew.log 2>&1
+0 3 1 * * /usr/bin/certbot renew --webroot -w /var/www/certbot --post-hook "/usr/bin/docker exec web15-ipconfig-frontend nginx -s reload" >> /var/log/certbot-renew.log 2>&1
 ```
 
 ## 4. 적용 결과 (Result)
